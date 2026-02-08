@@ -9,3 +9,6 @@ BUG FIX: validate input
 DEBUG: printing input
 MORE DEBUG
 MORE DEBUG
+BUG FIX: Adding key
+STAGED CHANGE
+Feature code
