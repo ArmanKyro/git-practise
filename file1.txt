@@ -1,0 +1,11 @@
+Hello Git
+Learning Git
+More changes
+More change
+More change
+More change
+More change
+BUG FIX: validate input
+DEBUG: printing input
+MORE DEBUG
+MORE DEBUG
